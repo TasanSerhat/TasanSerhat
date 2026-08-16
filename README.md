@@ -97,4 +97,5 @@ The system includes vehicle and reservation management, additional services, JWT
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/serhat-talha-tasan/) · [Email](mailto:tasanserhattalha@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/serhat-talha-tasan/)  
+[tasanserhattalha@gmail.com](mailto:tasanserhattalha@gmail.com)
