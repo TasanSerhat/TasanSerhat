@@ -37,7 +37,7 @@ I have worked on projects ranging from backend applications and databases to dis
 
 A telecom-oriented Online Charging System developed by a team of 16 and deployed to a Google Cloud VM using Docker Compose.
 
-I worked as the DevOps and release engineering contributor, responsible for establishing and maintaining the project's shared runtime infrastructure and deployment workflow. My work covered the repository and Compose structure, service and infrastructure integration, CI/CD and VM deployment, environment configuration, health and smoke checks, integration of the monitoring stack and operational support throughout the integration process.
+I was responsible for the DevOps and release engineering work for Imprava, establishing and maintaining the project's shared runtime infrastructure and deployment workflow. My work covered the repository and Compose structure, service and infrastructure integration, CI/CD and VM deployment, environment configuration, health and smoke checks, integration of the monitoring stack and operational support throughout the integration process.
 
 The project brought together multiple Spring Boot and Python services, event streaming, in-memory charging state, relational storage, object storage, authentication, web and mobile clients, and observability into a single deployable environment.
 
